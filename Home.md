@@ -7,11 +7,11 @@
 
 Шаблонизания директории
 ```
-envtemplater -ef .env -id inputDir -od outputDir
+envtemplater -ef envFile -id inputDir -od outputDir
 ```
 Шаблонизация файла
 ```
-envtemplater . -if inputFile -of outputFile -ef .env
+envtemplater -ef envFile -if inputFile -of outputFile 
 ```
 
 
