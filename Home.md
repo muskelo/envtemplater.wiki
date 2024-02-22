@@ -15,6 +15,22 @@ envtemplater -ef envFile -if inputFile -of outputFile
 ```
 
 
+# Флаги
+```
+Usage of envtemplater:
+  -ef string
+        Environment file
+  -id string
+        Input dir
+  -if string
+        Input file
+  -od string
+        Output dir
+  -of string
+        Output file
+```
+
+
 # Методы
 
 1. Env _string_
